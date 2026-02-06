@@ -1,0 +1,7 @@
+configuration.php
+cache/
+tmp/
+logs/
+administrator/cache/
+administrator/logs/
+
